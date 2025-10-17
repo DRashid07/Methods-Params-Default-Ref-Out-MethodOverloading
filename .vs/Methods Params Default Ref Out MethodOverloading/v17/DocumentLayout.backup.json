@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Methods Params Default Ref Out MethodOverloading\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B31A2C4-07A2-4894-BD05-62D3715640C5}|Methods Params Default Ref Out MethodOverloading\\Methods Params Default Ref Out MethodOverloading.csproj|c:\\users\\user\\desktop\\methods params default ref out methodoverloading\\methods params default ref out methodoverloading\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B31A2C4-07A2-4894-BD05-62D3715640C5}|Methods Params Default Ref Out MethodOverloading\\Methods Params Default Ref Out MethodOverloading.csproj|solutionrelative:methods params default ref out methodoverloading\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Methods Params Default Ref Out MethodOverloading\\Methods Params Default Ref Out MethodOverloading\\Program.cs",
+              "RelativeDocumentMoniker": "Methods Params Default Ref Out MethodOverloading\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Methods Params Default Ref Out MethodOverloading\\Methods Params Default Ref Out MethodOverloading\\Program.cs",
+              "RelativeToolTip": "Methods Params Default Ref Out MethodOverloading\\Program.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAIwB4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T12:03:52.955Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
