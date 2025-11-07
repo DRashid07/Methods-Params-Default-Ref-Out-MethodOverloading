@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Methods Params Default Ref Out MethodOverloading")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+efcf8a79334dc002d8a9c6b789e7b552e7ecfb54")]
 [assembly: System.Reflection.AssemblyProductAttribute("Methods Params Default Ref Out MethodOverloading")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Methods Params Default Ref Out MethodOverloading")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

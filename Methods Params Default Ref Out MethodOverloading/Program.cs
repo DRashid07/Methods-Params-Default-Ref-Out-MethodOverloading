@@ -20,7 +20,7 @@
             //CharacterUsedOnlyOneTime("kertenkele");
             //SadeVeYaMurekkebEded(12);
             //EnCoxTekrarlanan("salam necesen necesen salam");
-            //AreaofTriangle(3,4,5);
+            AreaofTriangle(3, 4, 60);
             //MiddleCharacter("sever");
             //SadeReqemCemi(123);
             //int eded = int.Parse(Console.ReadLine());
